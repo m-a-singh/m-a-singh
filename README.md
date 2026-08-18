@@ -24,6 +24,9 @@ Rust MCP server exposing local machine capabilities to AI clients over stdin/std
 ### 🧠 [local_first_LLM](https://github.com/m-a-singh/local_first_LLM) · Python
 Toolkit for production-grade LLM usage patterns: a LiteLLM wrapper with retry/backoff and typed error taxonomy; a three-stage **Architect → Judge → Polisher** prompt pipeline with faithfulness checking; and an idea-to-epic planner with strict JSON output, schema validation, and auto-repair loop.
 
+### 📈 [trade_desk](https://github.com/akhilsinghcodes/trade_desk) · Python
+Streamlit trading research dashboard backed by a live XGBoost 5-day return model — trained offline in a separate trade_ml pipeline, then run in-process for any ticker via real-time feature computation, not just the backtested set. Verdict engine blends technical signals with split-half stability validation (no live/dead edge shown without both halves of history agreeing); a Top Movers page ranks the full S&P 500 live; and a Paper Trading module locks the model's predictions against real entry prices to track hit-rate over time — literally back-testing the model against itself, going forward. LLM-assisted trade rationale via local Ollama or Claude Haiku, with per-call cost tracking.
+
 ---
 
 ## 🛠️ Languages
